@@ -6,11 +6,13 @@ public class Corredor extends Thread{
     private int numero;
     private Testigo testigo;
 
+    //Declaro el constructor del hilo/corredor
     public Corredor(int numero,Testigo testigo){
         this.numero = numero;
         this.testigo = testigo;
     }
 
+    //Uso run para decirle que tiene que hacer(correr y pasar el testigo
     @Override
     public void run() {
         try {
