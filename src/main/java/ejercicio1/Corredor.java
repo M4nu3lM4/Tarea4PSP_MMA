@@ -1,7 +1,5 @@
 package ejercicio1;
 
-import javax.naming.InterruptedNamingException;
-
 public class Corredor extends Thread{
     private int numero;
     private Testigo testigo;
@@ -12,7 +10,7 @@ public class Corredor extends Thread{
         this.testigo = testigo;
     }
 
-    //Uso run para decirle que tiene que hacer(correr y pasar el testigo
+    //Uso run para decirle que tiene que hacer(correr y pasar el testigo)
     @Override
     public void run() {
         try {
